@@ -1,0 +1,35 @@
+{
+  "extension": "fidelity_and_resolution",
+  "version": 1,
+  "dataset": "pubmed",
+  "feature_set": "full",
+  "reference_method": "pagerank",
+  "mean_aggregation_predictors": [
+    "degree",
+    "betweenness",
+    "closeness",
+    "kcore"
+  ],
+  "definition": "tie-aware Spearman vs original PageRank (fidelity) and own baseline (stability); resolution/tie fractions after 12-significant-digit rounding; undefined preserved as NaN",
+  "source_npz_sha256": {
+    "remove_05.npz": "cbcafe184835ea9a608610d205937afd59fbfdc8dc00570650c2d3720a0d756e",
+    "remove_10.npz": "f486bdcc865534295bc1748854aa95987ee2a69f0c9b24f6e9c77396c2056612",
+    "remove_20.npz": "27a121989401fd98d2968d97ff9358421eca24adf584263625bd558ed0b5ed87",
+    "add_random_05.npz": "8f45cafaf36dffe50cbad4170783d2f56b450a0f2d9ec56eef6961fb79707b9e",
+    "add_random_10.npz": "b4641129cca5237637852b7ad2fabed0488cf53ced20ebfc27142aeb168b8142",
+    "add_random_20.npz": "2c6bd79ce4ffe3458bb9ccf1385f56ae5f704a8406544541919627fda303ae11",
+    "add_dag_05.npz": "7a11a5500a549b7ddb02b215ac2b08dcd75184ae8f54f8b7dd429cf760673989",
+    "add_dag_10.npz": "60cdbd89a8d95560d781236659726ccb079417bd28fcfb66347a341cee237517",
+    "add_dag_20.npz": "902c107614a0de220c916053fa45b95e56580cf38c0225aae5344111ad84cf3b"
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.16.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "joblib": "1.6.0"
+  }
+}
