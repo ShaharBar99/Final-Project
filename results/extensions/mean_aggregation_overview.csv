@@ -1,0 +1,70 @@
+dataset,feature_set,method,settings,spearman_mean_over_settings,kendall_mean_over_settings,top10pct_kept_mean_over_settings,metric,mean_paired_diff_over_settings,settings_where_rf_higher,run_wins_total,run_losses_total
+pubmed,full,rf_with_pagerank,9,0.7358430673637143,0.6457098883312742,0.5647988424751488,,,,,
+pubmed,full,rf_without_pagerank,9,0.7938601082076561,0.6848963862576096,0.7189450739425371,,,,,
+pubmed,full,degree,9,0.9190214245941974,0.8784788276032247,0.9851179170623614,,,,,
+pubmed,full,betweenness,9,0.7234165148572542,0.6981519702193495,0.761735227202853,,,,,
+pubmed,full,closeness,9,0.8699215188724592,0.7940487571612195,0.8353947046996261,,,,,
+pubmed,full,pagerank,9,0.7934859606618312,0.7197591108330719,0.5647950842775803,,,,,
+pubmed,full,kcore,9,0.9080220691386344,0.8714283242730958,0.9884096971413735,,,,,
+pubmed,full,mean_aggregation,9,0.8588587314022901,0.7599501155178403,0.8120187158238907,,,,,
+pubmed,full,rf_without_pagerank - mean_aggregation,9,,,,spearman,-0.06499862319463416,1.0,26.0,244.0
+pubmed,full,rf_without_pagerank - mean_aggregation,9,,,,kendall,-0.07505372926023066,1.0,30.0,240.0
+pubmed,full,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,-0.12173003918992754,1.0,31.0,239.0
+pubmed,full,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,-0.09307364188135366,1.0,35.0,235.0
+pubmed,no_closeness,rf_with_pagerank,9,0.6935330282007287,0.6030648854601675,0.5647969633763645,,,,,
+pubmed,no_closeness,rf_without_pagerank,9,0.822162185294398,0.7367508281838412,0.6833261416756562,,,,,
+pubmed,no_closeness,degree,9,0.9190214245941974,0.8784788276032247,0.9851179170623614,,,,,
+pubmed,no_closeness,betweenness,9,0.7234165148572542,0.6981519702193495,0.761735227202853,,,,,
+pubmed,no_closeness,pagerank,9,0.7934859606618312,0.7197591108330719,0.5647950842775803,,,,,
+pubmed,no_closeness,kcore,9,0.9080220691386344,0.8714283242730958,0.9884096971413735,,,,,
+pubmed,no_closeness,mean_aggregation,9,0.8890010181532292,0.8219940536769719,0.8476713967880046,,,,,
+pubmed,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman,-0.06683883285883131,0.0,0.0,270.0
+pubmed,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,kendall,-0.08524322549313045,0.0,0.0,270.0
+pubmed,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,-0.15883672585593947,2.0,62.0,208.0
+pubmed,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,-0.16434525511234827,1.0,30.0,240.0
+cora,full,rf_with_pagerank,9,0.9302574698222789,0.8642552194171431,0.8619067215363513,,,,,
+cora,full,rf_without_pagerank,9,0.9206822851694404,0.8462222157005492,0.7994924554183815,,,,,
+cora,full,degree,9,0.9408900680908171,0.888747894361635,0.8703703703703703,,,,,
+cora,full,betweenness,9,0.8345499428906196,0.7801001020668418,0.6946502057613168,,,,,
+cora,full,closeness,9,0.9228676660525856,0.8708761793004977,0.815402487358207,,,,,
+cora,full,pagerank,9,0.9311288200442731,0.8696835217524161,0.8623045267489711,,,,,
+cora,full,kcore,9,0.8776990400542762,0.8436821623389519,0.8152465348784367,,,,,
+cora,full,mean_aggregation,9,0.8837787694300974,0.7748810914736396,0.7095610425240054,,,,,
+cora,full,rf_without_pagerank - mean_aggregation,9,,,,spearman,0.036903515739342994,8.0,239.0,31.0
+cora,full,rf_without_pagerank - mean_aggregation,9,,,,kendall,0.07134112422690947,9.0,265.0,5.0
+cora,full,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,0.22637551483565574,8.0,222.0,48.0
+cora,full,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,0.08993141289437584,6.0,199.0,68.0
+cora,no_closeness,rf_with_pagerank,9,0.9227177604617273,0.8548398737534694,0.8625788751714677,,,,,
+cora,no_closeness,rf_without_pagerank,9,0.8158039895586935,0.7107877022227727,0.7413580246913581,,,,,
+cora,no_closeness,degree,9,0.9408900680908171,0.888747894361635,0.8703703703703703,,,,,
+cora,no_closeness,betweenness,9,0.8345499428906196,0.7801001020668418,0.6946502057613168,,,,,
+cora,no_closeness,pagerank,9,0.9311288200442731,0.8696835217524161,0.8623045267489711,,,,,
+cora,no_closeness,kcore,9,0.8776990400542762,0.8436821623389519,0.8152465348784367,,,,,
+cora,no_closeness,mean_aggregation,9,0.8905654057261879,0.7887083550515952,0.7108641975308643,,,,,
+cora,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman,-0.07476141616749435,0.0,0.0,270.0
+cora,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,kendall,-0.07792065282882236,0.0,0.0,270.0
+cora,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,0.19950274531682513,6.0,194.0,76.0
+cora,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,0.030493827160493828,4.0,144.0,122.0
+citeseer,full,rf_with_pagerank,9,0.9051469710444336,0.8321028378116709,0.817836855260168,,,,,
+citeseer,full,rf_without_pagerank,9,0.9154749930457986,0.8479731382814103,0.775857759600091,,,,,
+citeseer,full,degree,9,0.9220914091745414,0.8828024691964446,0.9089130673700407,,,,,
+citeseer,full,betweenness,9,0.8195143278271537,0.7854222173058839,0.7024144397562119,,,,,
+citeseer,full,closeness,9,0.9227749223259983,0.8782165207686153,0.8481481481481482,,,,,
+citeseer,full,pagerank,9,0.9188387233560147,0.8605290851519587,0.8179618268575324,,,,,
+citeseer,full,kcore,9,0.8854344434889385,0.8653675823163988,0.9855865717934683,,,,,
+citeseer,full,mean_aggregation,9,0.887174707018901,0.8013677416070215,0.7894228584412634,,,,,
+citeseer,full,rf_without_pagerank - mean_aggregation,9,,,,spearman,0.0283002860268974,9.0,261.0,9.0
+citeseer,full,rf_without_pagerank - mean_aggregation,9,,,,kendall,0.04660539667438861,9.0,269.0,1.0
+citeseer,full,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,0.020131784360858523,3.0,127.0,143.0
+citeseer,full,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,-0.013565098841172444,3.0,101.0,165.0
+citeseer,no_closeness,rf_with_pagerank,9,0.9001703848793456,0.8244812634018368,0.8178254942058623,,,,,
+citeseer,no_closeness,rf_without_pagerank,9,0.8337148587376698,0.756970412719475,0.7503521926834811,,,,,
+citeseer,no_closeness,degree,9,0.9220914091745414,0.8828024691964446,0.9089130673700407,,,,,
+citeseer,no_closeness,betweenness,9,0.8195143278271537,0.7854222173058839,0.7024144397562119,,,,,
+citeseer,no_closeness,pagerank,9,0.9188387233560147,0.8605290851519587,0.8179618268575324,,,,,
+citeseer,no_closeness,kcore,9,0.8854344434889385,0.8653675823163988,0.9855865717934683,,,,,
+citeseer,no_closeness,mean_aggregation,9,0.8869981741963318,0.8146814052198605,0.7836125356125357,,,,,
+citeseer,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman,-0.053283315458661856,0.0,0.0,270.0
+citeseer,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,kendall,-0.05771099250038557,0.0,0.0,270.0
+citeseer,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,spearman_top10pct,0.02335495005402944,4.0,112.0,158.0
+citeseer,no_closeness,rf_without_pagerank - mean_aggregation,9,,,,top10pct_kept,-0.03326034292905454,1.0,39.0,231.0

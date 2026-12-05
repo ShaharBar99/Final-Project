@@ -1,0 +1,35 @@
+{
+  "extension": "mean_aggregation",
+  "version": 1,
+  "dataset": "cora",
+  "feature_set": "full",
+  "predictors": [
+    "degree",
+    "betweenness",
+    "closeness",
+    "kcore"
+  ],
+  "definition": "mean of frozen Min-Max scaled primary-model predictors; no PageRank, no clipping, no refit",
+  "top_share": 0.1,
+  "source_npz_sha256": {
+    "remove_05.npz": "d1b03cdb8479e9c6ba05bde8278627264174a90cc3c499fbdf383ff29edfdcac",
+    "remove_10.npz": "5b20296e51ca76ed76a114c5da9562281476fd24f61c44fc40478bd19a758e98",
+    "remove_20.npz": "541ea8a627ec6f7a7997ca0346bd223cc5fb265d8939f7b663dc30487ef92500",
+    "add_random_05.npz": "fa1b71d4774c5e3d18f079e16cfdf88786c4623228f3ba140d76a4e592d69e6a",
+    "add_random_10.npz": "2e761c7afae3a43cc274ee3049e09686c66c9df9aa44a93c002838685e1db295",
+    "add_random_20.npz": "a7e5d9ea52ec2671fd434374b4554144556d2d420af77b678e20eb80f5844318",
+    "add_dag_05.npz": "be59706db3b1b8b2c0c7d641e593ffe56b1046c7bf28a45d5952337b8b7e59a1",
+    "add_dag_10.npz": "25d9194b0742e60651871703635956876436fd23f122f9745065304e7e41f304",
+    "add_dag_20.npz": "309c3078510b78e0f76e4de537f9dc9d8e66810ee456c2aa09304c57915308b2"
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.16.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "joblib": "1.6.0"
+  }
+}
