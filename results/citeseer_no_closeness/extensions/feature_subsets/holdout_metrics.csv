@@ -1,0 +1,3 @@
+method,max_features,holdout_r2,holdout_spearman,train_nodes,test_nodes,n_repeats,scoring,seed
+rf_without_pagerank,1.0,0.45017379003838554,0.3951939958552595,2611,653,30,r2,42
+rf_without_pagerank_mf2,2.0,0.4203217222231217,0.39482327987940485,2611,653,30,r2,42

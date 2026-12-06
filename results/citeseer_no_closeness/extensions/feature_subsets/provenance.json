@@ -1,0 +1,44 @@
+{
+  "extension": "feature_subsets_mf2",
+  "version": 1,
+  "dataset": "citeseer",
+  "feature_set": "no_closeness",
+  "method": "rf_without_pagerank_mf2",
+  "max_features": 2,
+  "predictors": [
+    "degree",
+    "betweenness",
+    "kcore"
+  ],
+  "forest_settings": {
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "n_jobs": -1,
+    "max_features": 2
+  },
+  "holdout_test_size": 0.2,
+  "permutation_repeats": 30,
+  "permutation_scoring": "r2",
+  "seed": 42,
+  "source_npz_sha256": {
+    "remove_05.npz": "6294411e020bd6ae050c8d6b770181647aa919ded411575ef92e9b203ae0d1f9",
+    "remove_10.npz": "8c9911e57e11e051d305af6c2a17da89719315ffa8618a8192dd530109ca02b6",
+    "remove_20.npz": "954f759eb5a148a381736e7225445af76ec09170d83fcbf9d6456e8e49a4ee40",
+    "add_random_05.npz": "b88014d41ebb02d4bfa0769332a84de3167b4d7a70f167c14662898ddf581e3e",
+    "add_random_10.npz": "538baf557a67312f65ad592679ff1d71b6beb5818b24ec0d4505148e7fef3dd0",
+    "add_random_20.npz": "38976f85d08e98c43ea18c56b59cb760b5ff6777828756caf68d72cfe4854228",
+    "add_dag_05.npz": "970a248f22dabab9f5d9ada6b62102ffb7090467e08a31481f4d68765866e02d",
+    "add_dag_10.npz": "272aa0a09840f183d8991a3da9d85e2990b69524109e306f76b36cff6aa4aa76",
+    "add_dag_20.npz": "f4f1a78acbb885e95cf2163e6fce9c43ee1dde9ad2a401cdc5e98a680e9a3c5e"
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.16.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "joblib": "1.6.0"
+  }
+}
